@@ -1,0 +1,55 @@
+.root {
+    --main-bg-color: brown;
+}
+
+.max-width-1 {
+    max-width: 80vw;
+}
+
+.max-width-2 {
+    max-width: 60vw;
+}
+
+.m-auto {
+    margin: auto;
+}
+
+.my-2 {
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.btn {
+    padding: 0px 15px;
+    border: 3px solid black;
+    border-radius: 6px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn:hover {
+    color: white;
+    background-color: coral;
+}
+
+.form-input {
+    padding: 0px 15px;
+    font-size: 16px;
+    border: 2px solid black;
+    border-radius: 4px;
+    margin: 0 4px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.form-box input,
+textarea {
+    width: 52vw;
+    padding: 10px 6px;
+    margin: 7px 0;
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+    border: 2px solid orange;
+    border-radius: 10px;
+}

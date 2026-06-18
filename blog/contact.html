@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="iBlog is a simple blogging website for articles, ideas, and writing inspiration.">
+    <meta name="keywords" content="blog, articles, writing, technology, content">
+    <meta property="og:title" content="Contact iBlog">
+    <meta property="og:description" content="Read featured articles and blogging ideas on iBlog.">
+    <link rel="icon" href="img/logo.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/utils.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/mobile.css">
+    <title>Contact iBlog</title>
+</head>
+<body>
+    <nav class="navigation max-width-1 m-auto">
+        <div class="nav-left">
+            <a href="index.html" class="logo-link">
+                <img src="img/logo.png" width="185" alt="iBlog logo">
+            </a>
+            <ul>
+                <li><a  href="index.html">Home</a></li>
+                <li><a  href="about.html">About</a></li>
+                <li><a  href="blog.html">Blog</a></li>
+                <li><a class="active" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+            <form action="search.html" method="get">
+                <input class="form-input" type="search" name="query" placeholder="Article Search" aria-label="Search articles">
+                <button class="btn" type="submit">Search</button>
+            </form>
+        </div>
+    </nav>
+    <div class="max-width-1 m-auto"><hr></div>
+    <main class="contact-content">
+        <section class="max-width-1 m-auto">
+            <h2>Feel Free to Contact Us</h2>
+            <form class="contact-form" action="#" method="post">
+                <div class="form-box"><input type="text" name="name" placeholder="Enter Your Name" required></div>
+                <div class="form-box"><input type="email" name="email" placeholder="Enter Your Email ID" required></div>
+                <div class="form-box"><input type="tel" name="phone" placeholder="Enter Your Phone Number"></div>
+                <div class="form-box"><textarea name="message" cols="30" rows="10" placeholder="How may we help you?" required></textarea></div>
+                <div class="form-box"><button class="btn" type="submit">Submit</button></div>
+            </form>
+            <p class="form-note">This is a static demo form. Connect it with a backend or form service to receive real messages.</p>
+        </section>
+    </main>
+    <footer class="footer max-width-2 m-auto">
+        <p>Copyright &copy; iBlog.com</p>
+        <a href="https://www.vecteezy.com/free-vector/typewriter" target="_blank" rel="noopener">Vectors Credits: Vecteezy</a>
+    </footer>
+</body>
+</html>
